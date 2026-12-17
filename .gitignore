@@ -1,0 +1,12 @@
+node_modules/
+dist/
+public/tcm-cache/
+public/samples/
+exports/
+.impeccable/
+.env
+.env.*
+*.log
+*.tsbuildinfo
+scratch_test.mjs
+test.js
